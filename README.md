@@ -14,7 +14,7 @@ In this project I used the data to find:
 ## Dataset
 
 - One CSV file with 261,538 rows, from 1 May 2015 to 21 December 2025.
-- Columns: `_id`, `Timestamp` (the 15-minute slot), `Redemption Count` (tickets used) and `Sales Count` (tickets bought).
+- Columns:iD, Timestamp (the 15-minute slot), Redemption Count (tickets used) and Sales Count (tickets bought).
 - Total tickets sold: 12,972,051. Total tickets redeemed: 12,785,293.
 
 ## Tools used
