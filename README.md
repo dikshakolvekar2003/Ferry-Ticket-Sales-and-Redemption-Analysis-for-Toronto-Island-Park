@@ -54,3 +54,6 @@ Where the groups have different numbers of days (months, days, seasons), I used 
 - 2015 and 2025 are partial years, and the reasons for the low 2017 and 2020 are not in the data.
 - The file counts tickets, not people, and it has no information about the boats, the weather or the staff.
 
+**Dashboard file:** download the Power BI file below and open it with Power BI Desktop.
+
+[Download the Power BI file](https://github.com/dikshakolvekar2003/Ferry-Ticket-Sales-and-Redemption-Analysis-for-Toronto-Island-Park/raw/main/Ferry%20Ticket%20Sales%20and%20Redemption%20Analysis%20for%20Toronto%20Island%20Park.pbix)
